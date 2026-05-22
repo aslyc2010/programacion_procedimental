@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ingresos</title>
+    <style>
+ https://github.com/aslyc2010/programacion_procedimental.git       body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #4c8b76;
+            display: flex;
+            justify-content: center;https://github.com/aslyc2010/programacion_procedimental.git
+            align-items: center;
+            padding: 40px 20px;
+            margin: 0;
+        }
+        .form-container {
+            background: #b486df;
+            padding: 30px;
+            border-radius: 10px;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+            width: 100%;
+            max-width: 500px;
+        }
+        h2 {
+            text-align: center;
+            color: #333333;
+            margin-bottom: 25px;
+        }
+        .form-group {
+            margin-bottom: 18px;
+        }
+        .form-group label {
+            display: block;
+            margin-bottom: 6px;
+            font-weight: 600;
+            color: #4a4a4a;
+            font-size: 14px;
+        }
+        .form-group input, .form-group select {
+            width: 100%;
+            padding: 10px;
+            border: 1px solid #ccc;
+            border-radius: 6px;
+            box-sizing: border-box;
+            font-size: 14px;
+            transition: border-color 0.3s;
+        }
+        .form-group input:focus, .form-group select:focus {
+            border-color: #7641bd;
+            outline: none;
+        }
+        .btn-submit {
+            width: 100%;
+            padding: 12px;
+            background-color: #cdace4;
+            border: none;
+            color: white;
+            font-size: 16px;
+            font-weight: bold;
+            border-radius: 6px;
+            cursor: pointer;
+            transition: background-color 0.3s;
+            margin-top: 10px;
+        }
+        .btn-submit:hover {
+            background-color: #a567ce;
+        }
+    </style>
+</head>
+<body>
+
+<div class="form-container">
+    <h2>Formulario de Registro</h2>
+    <form action="#" method="POST">
+        
+        <div class="form-group">
+            <label for="nombre">Ingresos:</label>
+            <input type="text" id="nombre" name="nombre" required placeholder="Monto de ingresos">
+        </div>
+
+        <div class="form-group">
+            <label for="apellido">Egresos:</label>
+            <input type="text" id="apellido" name="apellido" required placeholder="Monto de egresos">
+        </div>
+
+        <div class="form-group">
+            <label for="telefono">Concepto:</label>
+            <input type="tel" id="telefono" name="telefono" required placeholder="Ej: 3001234567">
+        </div>
+
+        <div class="form-group">
+            <label for="tipo_documento">Fecha:</label>
+            <select id="tipo_documento" name="tipo_documento" required>
+                <option value="" disabled selected>Selecciona una opción</option>
+                <option value="CC">Cédula de Ciudadanía</option>
+                <option value="TI">Tarjeta de Identidad</option>
+                <option value="CE">Cédula de Extranjería</option>
+                <option value="Pasaporte">Pasaporte</option>
+            </select>
+        </div>
+
+       
+        <button type="submit" class="btn-submit">Registrar</button>
+
+    </form>
+</div>
+
+</body>
+</html>
