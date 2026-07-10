@@ -4,6 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Inventario</title>
+
     <style>
         body {
             font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
@@ -14,6 +15,7 @@
             justify-content: center;
             align-items: center;
         }
+
         .form-container {
             background-color: #eeb4e1;
             padding: 30px;
@@ -22,6 +24,7 @@
             width: 100%;
             max-width: 600px;
         }
+
         h2 {
             text-align: center;
             color: #2c3e50;
@@ -29,15 +32,18 @@
             border-bottom: 2px solid #da6ed1;
             padding-bottom: 10px;
         }
+
         .form-group {
             margin-bottom: 15px;
         }
+
         label {
             display: block;
             margin-bottom: 5px;
             color: #34495e;
             font-weight: bold;
         }
+
         input[type="text"],
         input[type="number"],
         select,
@@ -49,6 +55,7 @@
             box-sizing: border-box;
             font-size: 14px;
         }
+
         input[type="text"]:focus,
         input[type="number"]:focus,
         select:focus,
@@ -56,10 +63,12 @@
             border-color: #3498db;
             outline: none;
         }
+
         textarea {
             resize: vertical;
             height: 80px;
         }
+
         .btn-submit {
             background-color: #cc2e9d;
             color: white;
@@ -72,77 +81,83 @@
             font-weight: bold;
             margin-top: 10px;
         }
+
         .btn-submit:hover {
-            background-color: #27ae60;
+            background-color: #ae278c;
         }
     </style>
 </head>
+
 <body>
 
-<div class="form-container">
-    <h2>Registro de Inventario</h2>
-    
-    <form action="#" method="POST">
-        
-        <div class="form-group">
-            <label for="codigo">Código de Producto:</label>
-            <input type="text" id="codigo" name="codigo" placeholder="Ej: PROD-1023" required>
-        </div>
+    <div class="form-container">
 
-        <div class="form-group">
-            <label for="nombre">Nombre del Producto:</label>
-            <input type="text" id="nombre" name="nombre" placeholder="Ej: Salsa de tomate" required>
-        </div>
+        <h2>Registro de Inventario</h2>
 
-        <div class="form-group">
-            <label for="cantidad">Cantidad:</label>
-            <input type="number" id="cantidad" name="cantidad" min="0" placeholder="Ej: 50" required>
-        </div>
+        <form action="#" method="POST">
 
-        <div class="form-group">
-            <label for="descripcion">Descripción:</label>
-            <textarea id="descripcion" name="descripcion" placeholder="Detalles del producto, empaque, etc."></textarea>
-        </div>
+            <div class="form-group">
+                <label for="codigo">Código de Producto:</label>
+                <input type="text" id="codigo" name="codigo" placeholder="Ej: PROD-1023" required>
+            </div>
 
-        <div class="form-group">
-            <label for="marca">Marca:</label>
-            <input type="text" id="marca" name="marca" placeholder="Ej: Fruco" required>
-        </div>
+            <div class="form-group">
+                <label for="nombre">Nombre del Producto:</label>
+                <input type="text" id="nombre" name="nombre" placeholder="Ej: Salsa de tomate" required>
+            </div>
 
-        <div class="form-group">
-            <label for="valor_unitario">Valor Unitario ($):</label>
-            <input type="number" id="valor_unitario" name="valor_unitario" min="0" step="0.01" placeholder="Ej: 4.50" required>
-        </div>
+            <div class="form-group">
+                <label for="cantidad">Cantidad:</label>
+                <input type="number" id="cantidad" name="cantidad" min="0" placeholder="Ej: 50" required>
+            </div>
 
-        <div class="form-group">
-            <label for="categoria">Categoría:</label>
-            <select id="categoria" name="categoria" required>
-                <option value="" disabled selected>Selecciona una categoría</option>
-                <option value="carnes">Carnes y Pescados</option>
-                <option value="verduras">Frutas y Verduras</option>
-                <option value="abarrotes">Abarrotes y Conservas</option>
-                <option value="lacteos">Lácteos y Quesos</option>
-                <option value="bebidas">Bebidas y Refrescos</option>
-                <option value="limpieza">Elementos de Limpieza</option>
-            </select>
-        </div>
+            <div class="form-group">
+                <label for="descripcion">Descripción:</label>
+                <textarea id="descripcion" name="descripcion" placeholder="Detalles del producto, empaque, etc."></textarea>
+            </div>
 
-        <div class="form-group">
-            <label for="ubicacion">Ubicación en el Restaurante:</label>
-            <select id="ubicacion" name="ubicacion" required>
-                <option value="" disabled selected>Selecciona la ubicación</option>
-                <option value="nevera_1">Nevera Principal</option>
-                <option value="congelador">Congelador</option>
-                <option value="alacena_a">Alacena A (Secos)</option>
-                <option value="alacena_b">Alacena B (Líquidos)</option>
-                <option value="barra">Zona de Barra</option>
-            </select>
-        </div>
+            <div class="form-group">
+                <label for="marca">Marca:</label>
+                <input type="text" id="marca" name="marca" placeholder="Ej: Fruco" required>
+            </div>
 
-        <button type="submit" class="btn-submit">Guardar en Inventario</button>
+            <div class="form-group">
+                <label for="valor_unitario">Valor Unitario ($):</label>
+                <input type="number" id="valor_unitario" name="valor_unitario" min="0" step="0.01" placeholder="Ej: 4.50" required>
+            </div>
 
-    </form>
-</div>
+            <div class="form-group">
+                <label for="categoria">Categoría:</label>
+                <select id="categoria" name="categoria" required>
+                    <option value="" disabled selected>Selecciona una categoría</option>
+                    <option value="carnes">Carnes y Pescados</option>
+                    <option value="verduras">Frutas y Verduras</option>
+                    <option value="abarrotes">Abarrotes y Conservas</option>
+                    <option value="lacteos">Lácteos y Quesos</option>
+                    <option value="bebidas">Bebidas y Refrescos</option>
+                    <option value="limpieza">Elementos de Limpieza</option>
+                </select>
+            </div>
+
+            <div class="form-group">
+                <label for="ubicacion">Ubicación en el Restaurante:</label>
+                <select id="ubicacion" name="ubicacion" required>
+                    <option value="" disabled selected>Selecciona la ubicación</option>
+                    <option value="nevera_1">Nevera Principal</option>
+                    <option value="congelador">Congelador</option>
+                    <option value="alacena_a">Alacena A (Secos)</option>
+                    <option value="alacena_b">Alacena B (Líquidos)</option>
+                    <option value="barra">Zona de Barra</option>
+                </select>
+            </div>
+
+            <button type="submit" class="btn-submit">
+                Guardar en Inventario
+            </button>
+
+        </form>
+
+    </div>
 
 </body>
 </html>

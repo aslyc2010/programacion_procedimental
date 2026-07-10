@@ -4,95 +4,177 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Usuarios</title>
+
     <style>
-    body {
+        body {
             font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-            background-color: #4c8b76;
+            background-color: #d4549b;
             display: flex;
             justify-content: center;
             align-items: center;
             padding: 40px 20px;
             margin: 0;
         }
+
         .form-container {
-            background: #92a56f;
+            background: #c5166e;
             padding: 30px;
             border-radius: 10px;
             box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
             width: 100%;
             max-width: 500px;
         }
+
         h2 {
             text-align: center;
-            color: #333333;
+            color: #e981a4;
             margin-bottom: 25px;
         }
+
         .form-group {
             margin-bottom: 18px;
         }
+
         .form-group label {
             display: block;
             margin-bottom: 6px;
             font-weight: 600;
-            color: #4a4a4a;
+            color: #e772ca;
             font-size: 14px;
         }
-        .form-group input, .form-group select {
+
+        .form-group input,
+        .form-group select {
             width: 100%;
             padding: 10px;
             border: 1px solid #ccc;
             border-radius: 6px;
             box-sizing: border-box;
             font-size: 14px;
-            transition: border-color 0.3s;
         }
-        .form-group input:focus, .form-group select:focus {
+
+        .form-group input:focus,
+        .form-group select:focus {
             border-color: #007bff;
             outline: none;
         }
+
         .btn-submit {
             width: 100%;
             padding: 12px;
-            background-color: #007bff;
+            background-color: #ac4595;
             border: none;
             color: white;
             font-size: 16px;
             font-weight: bold;
             border-radius: 6px;
             cursor: pointer;
-            transition: background-color 0.3s;
             margin-top: 10px;
         }
+
         .btn-submit:hover {
-            background-color: #0056b3;
+            background-color: #eba6c6;
         }
     </style>
+
+    <script>
+        function ValidarDatos() {
+
+            let nombre = document.getElementById("nombre");
+            let apellido = document.getElementById("apellido");
+            let telefono = document.getElementById("telefono");
+            let tipo_documento = document.getElementById("tipo_documento");
+            let numero_documento = document.getElementById("numero_documento");
+            let correo = document.getElementById("correo");
+            let genero = document.getElementById("genero");
+            let cargo = document.getElementById("cargo");
+            let fecha_nacimiento = document.getElementById("fecha_nacimiento");
+            let contrasena = document.getElementById("contrasena");
+
+            if (nombre.value == "") {
+                alert("Ingrese el nombre");
+                return false;
+            }
+
+            if (apellido.value == "") {
+                alert("Ingrese el apellido");
+                return false;
+            }
+
+            if (telefono.value == "") {
+                alert("Ingrese el teléfono");
+                return false;
+            }
+
+            if (tipo_documento.value == "") {
+                alert("Seleccione el tipo de documento");
+                return false;
+            }
+
+            if (numero_documento.value == "") {
+                alert("Ingrese el número de documento");
+                return false;
+            }
+
+            if (correo.value == "") {
+                alert("Ingrese el correo electrónico");
+                return false;
+            }
+
+            if (genero.value == "") {
+                alert("Seleccione el género");
+                return false;
+            }
+
+            if (cargo.value == "") {
+                alert("Ingrese el cargo");
+                return false;
+            }
+
+            if (fecha_nacimiento.value == "") {
+                alert("Ingrese la fecha de nacimiento");
+                return false;
+            }
+
+            if (contrasena.value == "") {
+                alert("Ingrese la contraseña");
+                return false;
+            }
+
+            alert("Datos validados correctamente");
+            return true;
+        }
+    </script>
+
 </head>
+
 <body>
 
 <div class="form-container">
+
     <h2>Formulario de Registro</h2>
-    <form action="#" method="POST">
-        
+
+    <form action="#" method="POST" onsubmit="return ValidarDatos()">
+
         <div class="form-group">
             <label for="nombre">Nombre:</label>
-            <input type="text" id="nombre" name="nombre" required placeholder="Tu nombre">
+            <input type="text" id="nombre" name="nombre" placeholder="Tu nombre">
         </div>
 
         <div class="form-group">
             <label for="apellido">Apellido:</label>
-            <input type="text" id="apellido" name="apellido" required placeholder="Tu apellido">
+            <input type="text" id="apellido" name="apellido" placeholder="Tu apellido">
         </div>
 
         <div class="form-group">
             <label for="telefono">Teléfono:</label>
-            <input type="tel" id="telefono" name="telefono" required placeholder="Ej: 3001234567">
+            <input type="tel" id="telefono" name="telefono" placeholder="3001234567">
         </div>
 
         <div class="form-group">
             <label for="tipo_documento">Tipo de Documento:</label>
-            <select id="tipo_documento" name="tipo_documento" required>
-                <option value="" disabled selected>Selecciona una opción</option>
+            <select id="tipo_documento" name="tipo_documento">
+                <option value="">Seleccione una opción</option>
                 <option value="CC">Cédula de Ciudadanía</option>
                 <option value="TI">Tarjeta de Identidad</option>
                 <option value="CE">Cédula de Extranjería</option>
@@ -102,18 +184,18 @@
 
         <div class="form-group">
             <label for="numero_documento">Número de Documento:</label>
-            <input type="text" id="numero_documento" name="numero_documento" required placeholder="Número de identificación">
+            <input type="text" id="numero_documento" name="numero_documento" placeholder="Número de identificación">
         </div>
 
         <div class="form-group">
             <label for="correo">Correo Electrónico:</label>
-            <input type="email" id="correo" name="correo" required placeholder="ejemplo@correo.com">
+            <input type="email" id="correo" name="correo" placeholder="ejemplo@correo.com">
         </div>
 
         <div class="form-group">
             <label for="genero">Género:</label>
-            <select id="genero" name="genero" required>
-                <option value="" disabled selected>Selecciona tu género</option>
+            <select id="genero" name="genero">
+                <option value="">Seleccione una opción</option>
                 <option value="Masculino">Masculino</option>
                 <option value="Femenino">Femenino</option>
                 <option value="Otro">Otro / Prefiero no decirlo</option>
@@ -122,22 +204,23 @@
 
         <div class="form-group">
             <label for="cargo">Cargo:</label>
-            <input type="text" id="cargo" name="cargo" required placeholder="Ej: Desarrollador, Estudiante">
+            <input type="text" id="cargo" name="cargo" placeholder="Desarrollador, Estudiante, etc.">
         </div>
 
         <div class="form-group">
             <label for="fecha_nacimiento">Fecha de Nacimiento:</label>
-            <input type="date" id="fecha_nacimiento" name="fecha_nacimiento" required>
+            <input type="date" id="fecha_nacimiento" name="fecha_nacimiento">
         </div>
 
         <div class="form-group">
             <label for="contrasena">Contraseña:</label>
-            <input type="password" id="contrasena" name="contrasena" required placeholder="Crea una contraseña segura">
+            <input type="password" id="contrasena" name="contrasena" placeholder="Crea una contraseña">
         </div>
 
         <button type="submit" class="btn-submit">Registrar</button>
 
     </form>
+
 </div>
 
 </body>
